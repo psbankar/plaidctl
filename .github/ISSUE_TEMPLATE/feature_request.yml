@@ -1,0 +1,36 @@
+name: Feature request
+description: Suggest a new command, MCP tool, or behavior
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do that's awkward or impossible today
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you'd like
+      description: Command, flags, MCP tool signature, expected JSON shape — whatever you have in mind
+      render: bash
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What you tried instead
+    validations:
+      required: false
+  - type: textarea
+    id: plaid
+    attributes:
+      label: Plaid API surface (if you know it)
+      description: Endpoint, product, and whether it needs extra Link consent
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contribution
+      options:
+        - label: I'd be willing to open a PR for this
+        - label: I can help write tests / document it

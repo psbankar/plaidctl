@@ -1,5 +1,10 @@
 # plaidctl
 
+[![CI](https://github.com/psbankar/plaidctl/actions/workflows/ci.yml/badge.svg)](https://github.com/psbankar/plaidctl/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
 One Plaid layer for your finance stack: a small CLI and an MCP server over a
 single token store, so your ledger app, portfolio tracker and AI agent all read
 Plaid through the same tool instead of each embedding Plaid API calls.
@@ -165,6 +170,17 @@ uv venv .venv && uv pip install --python .venv/bin/python -e . pytest
 
 Tests run entirely against an in-process fake of the Plaid SDK — no network,
 no credentials.
+
+## Contributing
+
+Contributions are welcome — new Plaid products, better error messages, docs,
+tests, examples.
+
+- Read [CONTRIBUTING.md](CONTRIBUTING.md) for setup and where code belongs.
+- Browse [good first issues](https://github.com/psbankar/plaidctl/labels/good%20first%20issue)
+  or [help wanted](https://github.com/psbankar/plaidctl/labels/help%20wanted).
+- Ideas and usage questions: [Discussions](https://github.com/psbankar/plaidctl/discussions).
+- Security issues: private report via [SECURITY.md](SECURITY.md).
 
 ## License
 

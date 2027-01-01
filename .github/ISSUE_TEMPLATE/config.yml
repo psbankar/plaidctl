@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Question / idea
+    url: https://github.com/psbankar/plaidctl/discussions
+    about: Ask usage questions or float an idea before opening an issue
+  - name: Security report (private)
+    url: https://github.com/psbankar/plaidctl/security/advisories/new
+    about: Report vulnerabilities privately — never in a public issue

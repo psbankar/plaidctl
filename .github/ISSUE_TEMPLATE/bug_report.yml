@@ -1,0 +1,65 @@
+name: Bug report
+description: Something broke or returned the wrong result
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never paste real credentials, Item access tokens, or account data.** Redact account numbers, names and balances.
+  - type: input
+    id: version
+    attributes:
+      label: plaidctl version
+      description: Output of `plaidctl --version`
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where
+      options:
+        - CLI
+        - MCP server (plaidctl-mcp)
+        - Python client (import plaidctl)
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command or tool call
+      description: Exact command (or MCP tool name + arguments), with secrets redacted
+      render: bash
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect, what happened
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output / error
+      description: Include `--json` output if you can, and the full traceback for crashes
+      render: text
+    validations:
+      required: false
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: macOS 15, Python 3.13, PLAID_ENV=production
+  - type: dropdown
+    id: institution
+    attributes:
+      label: Which institution types are involved
+      multiple: true
+      options:
+        - Bank / checking / savings
+        - Credit card
+        - Investment / brokerage / 401k
+        - Loan / liabilities
+        - Not institution-specific
+    validations:
+      required: false
