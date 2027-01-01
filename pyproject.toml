@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "plaidctl"
+version = "0.1.0"
+description = "One Plaid token store, one client: a CLI and an MCP server on Plaid's official Python SDK"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Prasad Bankar" }]
+keywords = ["plaid", "mcp", "banking", "finance", "cli", "model-context-protocol"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: Financial",
+  "Topic :: Utilities",
+]
+dependencies = [
+  "plaid-python==49.0.0",
+  "mcp>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/psbankar/plaidctl"
+Issues = "https://github.com/psbankar/plaidctl/issues"
+
+[project.scripts]
+plaidctl = "plaidctl.cli:main"
+plaidctl-mcp = "plaidctl.mcp:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/plaidctl"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
